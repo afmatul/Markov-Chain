@@ -1,0 +1,93 @@
+/* style.qss — tema claro con alto contraste y encabezados legibles */
+
+QMainWindow {
+    background-color: #eaf0f6;
+}
+
+QLabel {
+    color: #2c3e50;
+    font-family: 'Segoe UI';
+    font-size: 13px;
+}
+
+QLineEdit {
+    background-color: #ffffff;
+    color: #111111;
+    border: 1px solid #9eabb4;
+    border-radius: 6px;
+    padding: 6px;
+}
+
+QFrame {
+    background-color: #ffffff;
+    border: 1px solid #cfd8dc;
+    border-radius: 8px;
+    padding: 10px;
+}
+
+#title, #dialogTitle {
+    color: #102a6b;
+}
+
+QTableWidget {
+    background-color: #ffffff;
+    color: #000000;
+    gridline-color: #c5d0d8;
+    font-family: 'Consolas';
+    font-size: 12px;
+    selection-background-color: #e1f5fe;
+    selection-color: #000000;
+    border: 1px solid #cfd8dc;
+    border-radius: 6px;
+}
+
+QHeaderView::section {
+    background-color: #3f51b5;
+    color: #ffffff;
+    padding: 6px 8px;
+    font-weight: bold;
+    border: 1px solid #2c3e50;
+}
+
+QPushButton {
+    color: #ffffff;
+    font-family: 'Segoe UI';
+    font-size: 13px;
+    border-radius: 8px;
+    padding: 8px 14px;
+    font-weight: 600;
+}
+
+/* Acciones principales */
+#calcBtn { background-color: #2ecc71; }
+#calcBtn:hover { background-color: #27ae60; }
+
+#graphBtn { background-color: #2980b9; }
+#graphBtn:hover { background-color: #1f618d; }
+
+#clearBtn { background-color: #e74c3c; }
+#clearBtn:hover { background-color: #c0392b; }
+
+#helpBtn { background-color: #9b59b6; }
+#helpBtn:hover { background-color: #8e44ad; }
+
+/* Botón aplicar estados */
+#applyBtn { background-color: #f39c12; }
+#applyBtn:hover { background-color: #d68910; }
+
+QTextEdit#helpText {
+    background-color: #fafafa;
+    color: #212121;
+    border: none;
+    font-size: 13px;
+}
+
+#footer {
+    color: #34515e;
+    font-style: italic;
+}
+QDialog {
+    background-color: #f7f9fc;
+    border-radius: 8px;
+}
+
